@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I’m a Lebanese developer building SyncMotors, a vehicle data API for dealerships.
+I’m a developer building SyncMotors, a vehicle data API for dealerships.
 
 ## <samp>SELECTED WORK</samp>
 
