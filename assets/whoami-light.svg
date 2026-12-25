@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284" height="68" viewBox="0 0 284 68" role="img" aria-labelledby="title">
+  <title id="title">stinger@fedora:~$ whoami — Ayman Naghi</title>
+  <style>
+    @keyframes blink {
+      0%, 62%, 100% { opacity: 1 }
+      75%, 86% { opacity: .14 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #trackpoint { animation: blink 2.2s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <!-- Dot grid: 4 units between centers, round caps form each dot. -->
+    <path id="A" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+    <path id="Y" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M4 8h0M12 8h0 M8 12h0 M8 16h0 M8 20h0 M8 24h0"/>
+    <path id="M" d="M0 0h0M16 0h0 M0 4h0M4 4h0M12 4h0M16 4h0 M0 8h0M8 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+    <path id="N" d="M0 0h0M16 0h0 M0 4h0M4 4h0M16 4h0 M0 8h0M4 8h0M16 8h0 M0 12h0M8 12h0M16 12h0 M0 16h0M12 16h0M16 16h0 M0 20h0M12 20h0M16 20h0 M0 24h0M16 24h0"/>
+    <path id="G" d="M4 0h0M8 0h0M12 0h0 M0 4h0M16 4h0 M0 8h0 M0 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M4 24h0M8 24h0M12 24h0"/>
+    <path id="H" d="M0 0h0M16 0h0 M0 4h0M16 4h0 M0 8h0M16 8h0 M0 12h0M4 12h0M8 12h0M12 12h0M16 12h0 M0 16h0M16 16h0 M0 20h0M16 20h0 M0 24h0M16 24h0"/>
+    <path id="I" d="M0 0h0M4 0h0M8 0h0 M4 4h0 M4 8h0 M4 12h0 M4 16h0 M4 20h0 M0 24h0M4 24h0M8 24h0"/>
+  </defs>
+  <circle id="trackpoint" cx="5" cy="12" r="4.6" fill="#d6261c"/>
+  <text x="22" y="17" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" letter-spacing="0.8" fill="#414953">stinger@fedora:~$ whoami</text>
+  <g transform="translate(2 40)" fill="none" stroke="#1f2328" stroke-linecap="round" stroke-width="3.55">
+    <use xlink:href="#A" x="0"/>
+    <use xlink:href="#Y" x="28"/>
+    <use xlink:href="#M" x="56"/>
+    <use xlink:href="#A" x="84"/>
+    <use xlink:href="#N" x="112"/>
+    <use xlink:href="#N" x="156"/>
+    <use xlink:href="#A" x="184"/>
+    <use xlink:href="#G" x="212"/>
+    <use xlink:href="#H" x="240"/>
+    <use xlink:href="#I" x="268"/>
+  </g>
+</svg>
